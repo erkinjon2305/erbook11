@@ -1,0 +1,29 @@
+{
+  "HomePage": {
+    "title": "ErBook - Online Kitob Do'koni",
+    "subtitle": "O'zbekistondagi eng zamonaviy va boy kitob do'koni. Barcha turdagi kitoblar: bosma, elektron va audio.",
+    "startShopping": "Xaridni boshlash",
+    "newArrivals": "Yangi asarlar",
+    "categories": {
+      "title": "Mashhur kategoriyalar",
+      "fiction": "Badiiy adabiyot",
+      "business": "Biznes va psixologiya",
+      "classics": "Jahon adabiyoti",
+      "uzbek": "O'zbek adabiyoti",
+      "children": "Bolalar adabiyoti",
+      "history": "Tarix"
+    },
+    "features": {
+      "selection": "Katta tanlov",
+      "delivery": "Tezkor yetkazib berish",
+      "audio": "Audio kitoblar"
+    }
+  },
+  "Navbar": {
+    "catalog": "Katalog",
+    "about": "Biz haqimizda",
+    "search": "Kitob qidirish...",
+    "login": "Kirish",
+    "cart": "Savat"
+  }
+}

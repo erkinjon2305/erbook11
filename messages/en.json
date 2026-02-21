@@ -1,0 +1,29 @@
+{
+  "HomePage": {
+    "title": "ErBook - Online Bookstore",
+    "subtitle": "The most modern and rich bookstore in Uzbekistan. All types of books: print, e-books, and audiobooks.",
+    "startShopping": "Start Shopping",
+    "newArrivals": "New Arrivals",
+    "categories": {
+      "title": "Popular Categories",
+      "fiction": "Fiction",
+      "business": "Business & Psychology",
+      "classics": "World Classics",
+      "uzbek": "Uzbek Literature",
+      "children": "Children's Literature",
+      "history": "History"
+    },
+    "features": {
+      "selection": "Wide Selection",
+      "delivery": "Fast Delivery",
+      "audio": "Audiobooks"
+    }
+  },
+  "Navbar": {
+    "catalog": "Catalog",
+    "about": "About Us",
+    "search": "Search books...",
+    "login": "Login",
+    "cart": "Cart"
+  }
+}
